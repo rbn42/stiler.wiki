@@ -1,4 +1,5 @@
 
+mplayer -ao null 1.mp4 -vo jpeg:outdir=output
 convert  -delay 50  output5/*   4.gif
 
 convert '*.jpg[200x]' resized%03d.png
